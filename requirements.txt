@@ -1,0 +1,8 @@
+kokoro-onnx
+sherpa-onnx
+numpy
+scipy
+soundfile
+soxr
+pillow
+fonttools

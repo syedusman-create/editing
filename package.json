@@ -1,0 +1,21 @@
+{
+  "name": "editing",
+  "private": true,
+  "description": "Video studio: property and product showcases, explainers, data and map stories, footage edits for Instagram Reels",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "doctor": "bash setup.sh --check"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@fontsource/bricolage-grotesque": "^5.3.2",
+    "@fontsource/mukta": "^5.3.1",
+    "@fontsource/poppins": "^5.3.1",
+    "d3-geo": "^3.1.2",
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.10.68",
+    "three": "^0.188.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

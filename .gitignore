@@ -1,0 +1,13 @@
+node_modules/
+vendor/
+models/
+.venv/
+__pycache__/
+.hyperframes/
+.media/
+renders/
+footage/
+*.mp4
+*.mov
+*.wav
+.DS_Store
