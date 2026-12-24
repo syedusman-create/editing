@@ -118,7 +118,7 @@ function space(t) { g.beginPath(); g.rect(0, 0, W, H); g.clip(); g.fillStyle = "
   if (t < C(26) + .3) { let n = 0; for (let r = 0; r < 4; r++) for (let k = 0; k < 4; k++, n++) { const x = 165 + k * 250, y = 700 + r * 270 + (r > 1 ? 160 : 0), star = n === 1, p = pop(C(23) + .1 + n * .06, t, .4); if (!p) continue; const hop = Math.abs(Math.sin(t * 7 + n * 1.3)) * 14 * (1 - out);
       if (star) continue; const f = clamp((t - win - hash(n) * .35) / .8); if (f >= 1) continue; at(x + (hash(n + 3) - .5) * 260 * f, y - hop + 1500 * f * f, .92 * p, (hash(n + 8) - .5) * 5 * f, () => robot(COLS[n % 5], t, n));
       const mv = Math.floor(t * 6 + n * 3.7); if (t > C(23) + 1.6 && f === 0) at(x + 78, y - 150, .9, 0, () => iconNet(0, 0, hash(mv + n * 31) > .5 ? 24 : 12)); }
-    const p = pop(C(23) + .4, t, .4); if (p) at(mix(415, 540, out), mix(700, 900, out) - Math.abs(Math.sin(t * 7)) * 14 * (1 - out) + mix(0, -430, rule), p * mix(.92, 2.5, out) * mix(1, .4, rule), 0, () => robot(CREAM, t, 1, { happy: out > .6 }));
+    const p = pop(C(23) + .4, t, .4); if (p) at(mix(415, 540, out), mix(700, 900, out) - Math.abs(Math.sin(t * 7)) * 14 * (1 - out) + 0, p * mix(.92, 2.5, out) * (1 - clamp(rule * 2.2)), 0, () => robot(CREAM, t, 1, { happy: out > .6 }));
     if (t > C(23) + 2.6 && t < win) { const r = Math.min(200, 1 + Math.floor((t - C(23) - 2.6) / (E(23) - C(23) - 2.8) * 200)); txt(`Round ${r} of 200`, 505, 400, 72, CREAM); } }
   if (rule > 0) { g.save(); g.globalAlpha = rule; const them = [0, 0, 1, 0], me = [0, 0, 0, 1], X = (i) => 308 + i * 158, y1 = 640, y2 = 930, step = (E(27) - C(27) - .3) / 4;
     txt("Them", 115, y1, 50, GOLD, "left"); txt("You", 115, y2, 50, CREAM, "left");

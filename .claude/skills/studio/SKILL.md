@@ -38,4 +38,4 @@ Always read `/hyperframes` for the render contract. Use one Lemo style per film;
 3. Voiceover before visuals when there is narration: it is the clock.
 4. `npx hyperframes check --json`, then `snapshot --at ...` and look at the frames. Look for clipped words, text over busy areas, empty frames.
 5. Render `--quality draft` while iterating and `high` once at the end. Three.js scenes take about 2 s a frame without a graphics card (10 minutes for 10 s): render in the background and say so.
-6. Look at frames of the finished file, measure its loudness (about −16 to −14 LUFS), then send it. Audio can be measured, not heard: say that.
+6. `bash tools/finish.sh <name>` renders and masters in one go (−14 LUFS, smaller file): post `renders/<name>.mp4`. Then look at frames of the finished file, measure its loudness (about −16 to −14 LUFS), then send it. Audio can be measured, not heard: say that.
