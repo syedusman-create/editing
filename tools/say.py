@@ -57,7 +57,7 @@ def main():
             for r in a.respell: say = say.replace(*r.split("=", 1))
             w, sr = speak(say)
             loud = np.flatnonzero(np.abs(w) > 0.01)  # trim the model's own silence so pauses are ours
-            if len(loud): w = w[max(0, loud[0] - sr // 50): loud[-1] + sr // 12]
+            if len(loud): w = w[max(0, loud[0] - sr // 14): loud[-1] + sr // 12]
             d = len(w) / sr; lines.append({"start": round(t, 3), "end": round(t + d, 3), "text": s})
             out += [w, np.zeros(int(sr * a.gap), np.float32)]; t += d + int(sr * a.gap) / sr
         out.append(np.zeros(int(sr * (a.para - a.gap)), np.float32)); t += int(sr * (a.para - a.gap)) / sr
