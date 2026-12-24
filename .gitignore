@@ -11,3 +11,6 @@ footage/
 *.mov
 *.wav
 .DS_Store
+
+# finished voiceovers belong to their project
+!projects/*/assets/*.wav

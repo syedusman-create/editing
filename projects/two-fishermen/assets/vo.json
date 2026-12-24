@@ -1,0 +1,152 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.342,
+  "text": "These two fishermen are about to destroy everything they own."
+ },
+ {
+  "start": 3.562,
+  "end": 4.649,
+  "text": "And the scary part?"
+ },
+ {
+  "start": 4.869,
+  "end": 6.23,
+  "text": "They're both being smart."
+ },
+ {
+  "start": 6.83,
+  "end": 7.577,
+  "text": "One lake."
+ },
+ {
+  "start": 7.797,
+  "end": 9.734,
+  "text": "Every night, each man picks a net."
+ },
+ {
+  "start": 9.954,
+  "end": 12.067,
+  "text": "If both go small, the lake refills."
+ },
+ {
+  "start": 12.287,
+  "end": 13.511,
+  "text": "Three baskets each."
+ },
+ {
+  "start": 13.731,
+  "end": 16.452,
+  "text": "But if Arjun goes big alone, he takes five."
+ },
+ {
+  "start": 16.672,
+  "end": 17.922,
+  "text": "Kabir gets zero."
+ },
+ {
+  "start": 18.143,
+  "end": 19.367,
+  "text": "And if both go big?"
+ },
+ {
+  "start": 19.587,
+  "end": 20.833,
+  "text": "The lake runs dry."
+ },
+ {
+  "start": 21.053,
+  "end": 22.276,
+  "text": "One basket each."
+ },
+ {
+  "start": 22.876,
+  "end": 24.121,
+  "text": "So, Arjun thinks."
+ },
+ {
+  "start": 24.341,
+  "end": 26.354,
+  "text": "If Kabir goes small, big wins."
+ },
+ {
+  "start": 26.574,
+  "end": 27.683,
+  "text": "Five beats three."
+ },
+ {
+  "start": 27.903,
+  "end": 30.144,
+  "text": "If Kabir goes big, big still wins."
+ },
+ {
+  "start": 30.364,
+  "end": 31.567,
+  "text": "One beats zero."
+ },
+ {
+  "start": 31.787,
+  "end": 32.857,
+  "text": "So he goes big."
+ },
+ {
+  "start": 33.077,
+  "end": 36.188,
+  "text": "And Kabir, thinking exactly the same, goes big too."
+ },
+ {
+  "start": 36.788,
+  "end": 38.019,
+  "text": "Two smart choices."
+ },
+ {
+  "start": 38.239,
+  "end": 39.406,
+  "text": "One empty lake."
+ },
+ {
+  "start": 39.627,
+  "end": 41.353,
+  "text": "This is the Prisoner's Dilemma."
+ },
+ {
+  "start": 41.953,
+  "end": 43.18,
+  "text": "So how do you escape it?"
+ },
+ {
+  "start": 43.4,
+  "end": 50.205,
+  "text": "Around nineteen eighty, Robert Axelrod made computer programs play this game, two hundred rounds a match."
+ },
+ {
+  "start": 50.425,
+  "end": 52.22,
+  "text": "The winner was one of the simplest."
+ },
+ {
+  "start": 52.44,
+  "end": 53.328,
+  "text": "Tit for Tat."
+ },
+ {
+  "start": 53.548,
+  "end": 54.568,
+  "text": "Start kind."
+ },
+ {
+  "start": 54.788,
+  "end": 56.99,
+  "text": "Then copy the other player's last move."
+ },
+ {
+  "start": 57.59,
+  "end": 61.28,
+  "text": "Because when there's a tomorrow, being fair can be the smart move."
+ },
+ {
+  "start": 61.5,
+  "end": 63.106,
+  "text": "So, who's in your other boat?"
+ }
+]

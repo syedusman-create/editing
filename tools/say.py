@@ -23,6 +23,7 @@ def main():
     p.add_argument("script", nargs="?"); p.add_argument("--text"); p.add_argument("-o", "--out", default="vo.wav")
     p.add_argument("--voice", default="heart", choices=VOICES); p.add_argument("--speed", type=float, default=1.0)
     p.add_argument("--gap", type=float, default=0.28, help="seconds between sentences"); p.add_argument("--para", type=float, default=0.7, help="seconds at a blank line")
+    p.add_argument("--respell", action="append", default=[], metavar="WORD=SOUND", help="say WORD as SOUND; vo.json keeps WORD for captions")
     a = p.parse_args()
     text = a.text or (pathlib.Path(a.script).read_text(encoding="utf-8") if a.script else sys.exit("give a script file or --text"))
     voice, lang = VOICES[a.voice]
@@ -32,7 +33,9 @@ def main():
     out, lines, t, sr = [], [], 0.0, 24000
     for para in re.split(r"\n\s*\n", text.strip()):
         for s in [s.strip() for s in re.split(r"(?<=[.!?।])\s+|\n", para) if s.strip()]:
-            w, sr = k.create(s, voice=voice, speed=a.speed, lang=lang)
+            say = s
+            for r in a.respell: say = say.replace(*r.split("=", 1))
+            w, sr = k.create(say, voice=voice, speed=a.speed, lang=lang)
             loud = np.flatnonzero(np.abs(w) > 0.01)  # trim the model's own silence so pauses are ours
             if len(loud): w = w[max(0, loud[0] - sr // 50): loud[-1] + sr // 12]
             d = len(w) / sr; lines.append({"start": round(t, 3), "end": round(t + d, 3), "text": s})

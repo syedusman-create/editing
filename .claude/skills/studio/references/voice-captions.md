@@ -8,6 +8,6 @@
 - One sentence a line; a blank line is a longer pause. About 2.5 English words a second: 60–70 words fill 30 s.
 - `vo.json` beside it holds each sentence's measured start and end: time scenes and captions from it.
 - Hindi: write in Devanagari, numbers and symbols as words (`चार`, not `4`; `एक करोड़ रुपये`, not `₹1,00,00,000`). English loan words in Devanagari (`बेडरूम`).
-- Check a take by transcribing it: `tools/transcribe.py vo.wav --lang hi`. A wrong word there usually means a wrong pronunciation: respell it.
+- Check a take by transcribing it: `tools/transcribe.py vo.wav --lang hi`. A wrong word there usually means a wrong pronunciation: respell it with `--respell "Kabir=Kabeer"` (captions keep the real spelling).
 - Captions: phrases of 2–5 words, bottom of the safe area, one clip per phrase on a `captions` track. Phrase times are measured; word times inside a phrase are estimates.
 - The voices are synthetic. Kokoro does not clone anyone's voice.

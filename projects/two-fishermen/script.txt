@@ -1,0 +1,23 @@
+These two fishermen are about to destroy everything they own.
+And the scary part? They're both being smart.
+
+One lake. Every night, each man picks a net.
+If both go small, the lake refills. Three baskets each.
+But if Arjun goes big alone, he takes five. Kabir gets zero.
+And if both go big? The lake runs dry. One basket each.
+
+So, Arjun thinks.
+If Kabir goes small, big wins. Five beats three.
+If Kabir goes big, big still wins. One beats zero.
+So he goes big. And Kabir, thinking exactly the same, goes big too.
+
+Two smart choices. One empty lake.
+This is the Prisoner's Dilemma.
+
+So how do you escape it?
+Around nineteen eighty, Robert Axelrod made computer programs play this game, two hundred rounds a match.
+The winner was one of the simplest. Tit for Tat.
+Start kind. Then copy the other player's last move.
+
+Because when there's a tomorrow, being fair can be the smart move.
+So, who's in your other boat?
