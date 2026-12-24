@@ -11,3 +11,7 @@
 - Check a take by transcribing it: `tools/transcribe.py vo.wav --lang hi`. A wrong word there usually means a wrong pronunciation: respell it with `--respell "Kabir=Kabeer"` (captions keep the real spelling).
 - Captions: phrases of 2–5 words, bottom of the safe area, one clip per phrase on a `captions` track. Phrase times are measured; word times inside a phrase are estimates.
 - The voices are synthetic. Kokoro does not clone anyone's voice.
+
+## Which voice
+
+The owner found Kokoro `michael` robotic. Default to Supertonic 3: `--voice s0` … `s9`, each speaks English and Hindi. `s5` has the liveliest pitch by measurement; s6, s7 and s9 are the deepest. Write short spoken lines, and vary their length.

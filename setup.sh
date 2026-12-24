@@ -8,6 +8,8 @@ export HYPERFRAMES_NO_TELEMETRY=1
 KOKORO=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 ASR=https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models
 W=models/sherpa-onnx-whisper-turbo
+ST=sherpa-onnx-supertonic-3-tts-int8-2026-05-11
+TTS=https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models
 get() { [ -s "$2" ] || { curl -fsSL --retry 3 -o "$2.part" "$1" && mv "$2.part" "$2"; }; }
 
 if [ "${1:-}" != --check ]; then
@@ -26,6 +28,7 @@ if [ "${1:-}" != --check ]; then
   get $KOKORO/voices-v1.0.bin models/voices-v1.0.bin & pids+=($!)
   get $ASR/silero_vad.onnx models/silero_vad.onnx & pids+=($!)
   { [ -s $W/turbo-encoder.int8.onnx ] || curl -fsSL --retry 3 $ASR/sherpa-onnx-whisper-turbo.tar.bz2 | tar xj -C models; } & pids+=($!)
+  { [ -s models/$ST/vocoder.int8.onnx ] || curl -fsSL --retry 3 $TTS/$ST.tar.bz2 | tar xj -C models; } & pids+=($!)
   for p in "${pids[@]}"; do wait "$p"; done
   # Lemo shares the studio's Python and voice model
   ln -sfn ../../.venv vendor/lemo-opuscar/.venv
@@ -40,5 +43,6 @@ ok "Maps (d3-geo, world-atlas)"     "[ -d node_modules/d3-geo ] && [ -d node_mod
 ok "Lemo Opuscar styles"            "[ -f vendor/lemo-opuscar/styles/README.md ]"
 ok "PixelFX"                        "[ -f vendor/pixelfx/tools/render.mjs ]"
 ok "Text to speech (Kokoro)"        "[ -s models/kokoro-v1.0.onnx ] && .venv/bin/python -c 'import kokoro_onnx'"
+ok "Text to speech (Supertonic 3)" "[ -s models/$ST/vocoder.int8.onnx ]"
 ok "Speech to text (Whisper turbo)" "[ -s $W/turbo-encoder.int8.onnx ] && .venv/bin/python -c 'import sherpa_onnx'"
 exit $bad

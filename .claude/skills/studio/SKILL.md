@@ -20,6 +20,14 @@ HyperFrames is the base: it owns the timeline, text, sound and the MP4. The othe
 
 Always read `/hyperframes` for the render contract. Use one Lemo style per film; don't mix styles.
 
+## Style and taste
+
+- Read `MOTION.md` at the repo root first if it exists: it is the owner's style file. `/brand-intake` writes one; `/reverse-any-video` studies a clip in `references/`.
+- `references/` holds reels and screenshots to learn from, `icons/` the owner's icons, `final/` numbered finished versions (never overwrite one).
+- Motion recipes: `/motion-effects`, `/motion-design`, `/gsap-*`, `/vox-explainer`. Look: `/frontend-design`.
+- One sound per move: pop = lands, whoosh = slides, tick = counts, click = cursor.
+- `/sound-effects`, `/music` and `/text-to-speech` are ElevenLabs: they need the owner's key and may cost money. Ask first; the free voice is `tools/say.py`.
+
 ## Defaults
 
 - 1080×1920, 30 fps, H.264 + AAC. 15–30 s unless asked; explainers up to 60 s.
